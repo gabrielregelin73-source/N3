@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apresentação Pessoal - Gabriel Regelin Castro</title>
+    
+    <!-- Tailwind CSS para Estilização Rápida e Responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome para Ícones das Redes Sociais -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    </head>
+<body class="min-h-screen flex flex-col justify-between">
+
+    <!-- Cabeçalho de Navegação -->
+    <header class="bg-[#1e293b] border-b border-[#334155] sticky top-0 z-50 py-4 px-6">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            
+            <a href="#home" class="text-lg font-bold tracking-wider text-indigo-400">
+                PORTFÓLIO ACADÉMICO
+            </a>
+            
+            <nav class="flex space-x-6 text-sm font-medium text-slate-300">
+                <a href="#home" class="hover:text-indigo-400 transition-colors">Início</a>
+                <a href="#sobre" class="hover:text-indigo-400 transition-colors">Sobre Mim</a>
+                <a href="#api-servicos" class="hover:text-indigo-400 transition-colors">Serviços API</a>
+            </nav>
+            
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal estruturado por Seções -->
+    <main class="flex-grow max-w-5xl mx-auto px-6 w-full py-12 space-y-20">
+
+        <!-- ==========================================
+             SEÇÃO 1: APRESENTAÇÃO / CARTÃO DE VISITAS
+             ========================================== -->
+        <section id="home" class="grid md:grid-cols-12 gap-8 items-center pt-4">
+            
+            <!-- Texto de Boas-Vindas e Apresentação -->
+            <div class="md:col-span-7 space-y-5">
+                
+                <span class="inline-block px-3 py-1 text-xs font-semibold text-indigo-400 bg-indigo-500/10 rounded-full">
+                    Estudante de Engenharia Frontend
+                </span>
+                
+                <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">
+                    Gabriel Regelin Castro
+                </h1>
+                
+                <p class="text-slate-450 text-sm leading-relaxed max-w-lg text-justify text-slate-300">
+                    Olá sou aluno de analista de desenvolvimento de sistemas, tenho 19 anos, moro em Sinop-MT e estou a concluir o primeiro semestretécnico na UNIFASIPE. Sou apaixonado por tecnologia e desenvolvimento web, e estou entusiasmado para aplicar meus conhecimentos adquiridos no curso em projetos práticos e desafiadores.
+                </p>
+
+                <!-- Links de Redes Sociais Exigidos -->
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="https://github.com" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                        <i class="fab fa-github text-indigo-400"></i> GitHub
+                    </a>
+                    
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                        <i class="fab fa-linkedin text-indigo-400"></i> LinkedIn
+                    </a>
+
+                    <a href="https://www.instagram.com/gabriel_rcbr/" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                        <i class="fab fa-instagram text-indigo-400"></i> Instagram
+                    </a>
+                    
+                    <a href="mailto:gabriel@unifasipe.edu.br" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                        <i class="fas fa-envelope text-indigo-400"></i> Contacto
+                    </a>
+                    
+                </div>
+                
+            </div>
+
+            <!-- Cartão Físico Simulado (Cartão de Visita) -->
+            <div class="md:col-span-5 flex justify-center">
+                
+                <div class="card-basico w-full max-w-xs p-6 space-y-4">
+                    
+                    <div class="flex items-center gap-4">
+                        
+                        <!-- Avatar / Sigla do Estudante -->
+                        <div class="w-14 h-14 rounded-full bg-slate-700 flex items-center justify-center text-indigo-400 text-2xl font-bold">
+                            GC
+                        </div>
+                        
+                        <div>
+                            <h2 class="text-base font-bold text-white">Gabriel R. Castro</h2>
+                            <p class="text-xs text-indigo-400">Desenvolvedor Júnior</p>
+                        </div>
+                        
+                    </div>
+                    
+                    <!-- Informações Académicas e de Localização -->
+                    <div class="border-t border-slate-700 pt-3 space-y-1.5 text-xs text-slate-400">
+                        <p><strong>Instituição:</strong> UNIFASIPE</p>
+                        <p><strong>Unidade:</strong> Sinop - MT</p>
+                        <p><strong>Objetivo:</strong> Concluir a avaliação N3</p>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            
+        </section>
+
+        <!-- ==========================================
+             SEÇÃO 2: DETALHES ACADÉMICOS / SOBRE MIM
+             ========================================== -->
+        <section id="sobre" class="space-y-6">
+            
+            <div class="border-b border-slate-800 pb-4">
+                <h2 class="text-2xl font-bold text-white">Sobre o Projeto</h2>
+                <p class="text-xs text-slate-400 mt-1">Metodologias e conceitos aplicados no desenvolvimento frontend.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+                
+                <div class="p-5 rounded-lg bg-slate-800/50 border border-slate-800">
+                    <h3 class="font-bold text-indigo-400 text-sm mb-1">Layout Limpo</h3>
+                    <p class="text-xs text-slate-400">Componentes estruturados de forma clara para facilitar a navegação em qualquer ecrã.</p>
+                </div>
+                
+                <div class="p-5 rounded-lg bg-slate-800/50 border border-slate-800">
+                    <h3 class="font-bold text-indigo-400 text-sm mb-1">Tecnologias</h3>
+                    <p class="text-xs text-slate-400">Desenvolvimento com HTML5, Tailwind CSS e requisições dinâmicas nativas com JavaScript.</p>
+                </div>
+                
+                <div class="p-5 rounded-lg bg-slate-800/50 border border-slate-800">
+                    <h3 class="font-bold text-indigo-400 text-sm mb-1">Versionamento</h3>
+                    <p class="text-xs text-slate-400">Código preparado para envio ao repositório GitHub e publicação automática na Vercel.</p>
+                </div>
+                
+            </div>
+            
+        </section>
+
+        <!-- ==========================================
+             SEÇÃO 3: INTEGRAÇÃO BRASILAPI - 3 SERVIÇOS
+             ========================================== -->
+        <section id="api-servicos" class="space-y-8">
+            
+            <div class="border-b border-slate-800 pb-4">
+                <h2 class="text-2xl font-bold text-white">Integração com a BrasilAPI</h2>
+                <p class="text-xs text-slate-400 mt-1">Pesquisas diretas em tempo real utilizando serviços de dados nacionais.</p>
+            </div>
+
+            <!-- Caixa de Alerta Personalizada para Erros de Validação -->
+            <div id="caixa-erro" class="hidden p-3 text-xs rounded-lg bg-red-950/40 border border-red-500/30 text-red-300 flex items-center gap-2">
+                <i class="fas fa-info-circle"></i>
+                <span id="texto-erro">Erro na requisição.</span>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+
+                <!-- SERVIÇO 1: CEP -->
+                <div class="card-basico p-5 flex flex-col justify-between">
+                    
+                    <div class="space-y-3">
+                        
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-sm text-white">1. Pesquisa de CEP</h3>
+                            <i class="fas fa-map-marker-alt text-indigo-400 text-base"></i>
+                        </div>
+                        
+                        <p class="text-xs text-slate-400">Obtenha dados de morada completos instantaneamente através do código postal.</p>
+                        
+                        <input id="cep-campo" type="text" placeholder="Apenas números (Ex: 78550000)" maxlength="8" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-indigo-500">
+                        
+                    </div>
+                    
+                    <div class="mt-4">
+                        <button onclick="obterCEP()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-500 rounded text-xs font-semibold transition-colors">
+                            Pesquisar CEP
+                        </button>
+                    </div>
+                    
+                    <!-- Área de Resposta CEP -->
+                    <div id="bloco-resposta-cep" class="hidden mt-3 pt-3 border-t border-slate-700 text-xs space-y-1 text-slate-300"></div>
+                    
+                </div>
+
+                <!-- SERVIÇO 2: DDD -->
+                <div class="card-basico p-5 flex flex-col justify-between">
+                    
+                    <div class="space-y-3">
+                        
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-sm text-white">2. Cidades por DDD</h3>
+                            <i class="fas fa-phone-alt text-indigo-400 text-base"></i>
+                        </div>
+                        
+                        <p class="text-xs text-slate-400">Consulte o estado de origem e veja a listagem de municípios que pertencem ao código de área.</p>
+                        
+                        <input id="ddd-campo" type="text" placeholder="Ex: 66" maxlength="2" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-indigo-500">
+                        
+                    </div>
+                    
+                    <div class="mt-4">
+                        <button onclick="obterDDD()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-500 rounded text-xs font-semibold transition-colors">
+                            Pesquisar DDD
+                        </button>
+                    </div>
+                    
+                    <!-- Área de Resposta DDD -->
+                    <div id="bloco-resposta-ddd" class="hidden mt-3 pt-3 border-t border-slate-700 text-xs space-y-1 text-slate-300"></div>
+                    
+                </div>
+
+                <!-- SERVIÇO 3: FERIADOS NACIONAIS -->
+                <div class="card-basico p-5 flex flex-col justify-between">
+                    
+                    <div class="space-y-3">
+                        
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-sm text-white">3. Calendário de Feriados</h3>
+                            <i class="fas fa-calendar-alt text-indigo-400 text-base"></i>
+                        </div>
+                        
+                        <p class="text-xs text-slate-400">Verifique a listagem oficial de feriados nacionais indicando o ano desejado.</p>
+                        
+                        <select id="ano-campo" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-xs text-slate-300 focus:outline-none focus:border-indigo-500">
+                            <option value="2026">2026 (Ano Corrente)</option>
+                            <option value="2027">2027</option>
+                            <option value="2025">2025</option>
+                        </select>
+                        
+                    </div>
+                    
+                    <div class="mt-4">
+                        <button onclick="obterFeriados()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-500 rounded text-xs font-semibold transition-colors">
+                            Listar Feriados
+                        </button>
+                    </div>
+                    
+                    <!-- Área de Resposta Feriados -->
+                    <div id="bloco-resposta-feriados" class="hidden mt-3 pt-3 border-t border-slate-700 text-xs space-y-1 text-slate-300 max-h-40 overflow-y-auto"></div>
+                    
+                </div>
+
+            </div>
+            
+        </section>
+
+    </main>
+
+    <!-- Rodapé Académico -->
+    <footer class="bg-[#1e293b] border-t border-[#334155] py-6 px-6 text-center text-xs text-slate-400">
+        <p class="mb-1">© 2026 Gabriel Regelin Castro - Todos os direitos reservados.</p>
+        <p>Frontend Design Engineering - Trabalho Académico N3 - UNIFASIPE</p>
+    </footer>
+    <script src="index.script.js" defer></script>
+</body>
+</html>
