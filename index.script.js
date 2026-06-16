@@ -1,16 +1,16 @@
-// Função auxiliar para exibir feedback visual de erro no ecrã de forma limpa
-        function mostrarMensagemErro(texto) {
-            const caixa = document.getElementById('caixa-erro');
-            const elementoTexto = document.getElementById('texto-erro');
-            
-            elementoTexto.textContent = texto;
-            caixa.classList.remove('hidden');
-            
-            // Oculta automaticamente após 5 segundos
-            setTimeout(() => {
-                caixa.classList.add('hidden');
-            }, 5000);
-        }
+// Função auxiliar para exibir feedback visual de erro na tela de forma limpa
+function mostrarMensagemErro(texto) {
+    const caixa = document.getElementById('caixa-erro');
+    const elementoTexto = document.getElementById('texto-erro');
+    
+    elementoTexto.textContent = texto;
+    caixa.classList.remove('hidden');
+    
+    // Oculta automaticamente após 5 segundos
+    setTimeout(() => {
+        caixa.classList.add('hidden');
+    }, 5000);
+}
 
         // Função de envio com Retry Exponencial em caso de falha temporária de rede
         async function fazerRequisicaoComSeguranca(url, tentativasMaximas = 5) {
@@ -46,7 +46,7 @@
             }
 
             bloco.classList.remove('hidden');
-            bloco.innerHTML = `<span class="text-indigo-400"><i class="fas fa-spinner animate-spin"></i> A pesquisar...</span>`;
+            bloco.innerHTML = `<span class="text-indigo-400"><i class="fas fa-spinner animate-spin"></i> Pesquisando...</span>`;
 
             try {
                 const dados = await fazerRequisicaoComSeguranca(`https://brasilapi.com.br/api/cep/v2/${cepLimpo}`);
@@ -64,6 +64,7 @@
             }
         }
 
+        // LÓGICA DO SERVIÇO 2: DDD
         async function obterDDD() {
             const dddLimpo = document.getElementById('ddd-campo').value.replace(/\D/g, '');
             const bloco = document.getElementById('bloco-resposta-ddd');
@@ -74,7 +75,7 @@
             }
 
             bloco.classList.remove('hidden');
-            bloco.innerHTML = `<span class="text-indigo-400"><i class="fas fa-spinner animate-spin"></i> A obter dados...</span>`;
+            bloco.innerHTML = `<span class="text-indigo-400"><i class="fas fa-spinner animate-spin"></i> Obtendo dados...</span>`;
 
             try {
                 const dados = await fazerRequisicaoComSeguranca(`https://brasilapi.com.br/api/ddd/v1/${dddLimpo}`);
@@ -102,41 +103,32 @@
             }
         }
 
-        // LÓGICA DO SERVIÇO 3: FERIADOS NACIONAIS
-        async function obterFeriados() {
-            const anoSelecao = document.getElementById('ano-campo').value;
-            const bloco = document.getElementById('bloco-resposta-feriados');
+        // LÓGICA DO SERVIÇO 3: CONSULTA DE CNPJ
+        async function obterCNPJ() {
+            const cnpjLimpo = document.getElementById('cnpj-campo').value.replace(/\D/g, '');
+            const bloco = document.getElementById('bloco-resposta-cnpj');
+
+            if (cnpjLimpo.length !== 14) {
+                mostrarMensagemErro('Insira um CNPJ válido com exatamente 14 dígitos.');
+                return;
+            }
 
             bloco.classList.remove('hidden');
-            bloco.innerHTML = `<span class="text-indigo-400"><i class="fas fa-spinner animate-spin"></i> A ler feriados...</span>`;
+            bloco.innerHTML = `<span class="text-indigo-400"><i class="fas fa-spinner animate-spin"></i> Pesquisando CNPJ...</span>`;
 
             try {
-                const dados = await fazerRequisicaoComSeguranca(`https://brasilapi.com.br/api/feriados/v1/${anoSelecao}`);
-                
-                let conteudoHTML = dados.map(item => {
-                    const dataObj = new Date(item.date);
-                    const dataFormatada = dataObj.toLocaleDateString('pt-PT', {
-                        timeZone: 'UTC',
-                        day: '2-digit',
-                        month: 'short'
-                    });
-
-                    return `
-                        <div class="flex justify-between items-center p-1.5 bg-slate-800/40 rounded border-l-2 border-indigo-500">
-                            <span class="font-medium text-[11px] text-white">${item.name}</span>
-                            <span class="text-[10px] bg-indigo-500/15 text-indigo-300 px-1 py-0.5 rounded">${dataFormatada}</span>
-                        </div>
-                    `;
-                }).join('');
-
+                const dados = await fazerRequisicaoComSeguranca(`https://brasilapi.com.br/api/cnpj/v1/${cnpjLimpo}`);
                 bloco.innerHTML = `
-                    <div class="space-y-1.5 bg-slate-900/60 p-2 rounded">
-                        <p class="font-semibold text-xs mb-1">Total: ${dados.length} feriados</p>
-                        ${conteudoHTML}
+                    <div class="space-y-1 bg-slate-900/60 p-2 rounded text-[11px]">
+                        <p><strong>Razão Social:</strong> ${dados.razao_social || 'Não disponível'}</p>
+                        <p><strong>Nome Fantasia:</strong> ${dados.nome_fantasia || 'Não disponível'}</p>
+                        <p><strong>Situação Cadastral:</strong> ${dados.descricao_situacao_cadastral || 'Não disponível'}</p>
+                        <p><strong>Cidade/UF:</strong> ${dados.municipio} - ${dados.uf}</p>
                     </div>
                 `;
             } catch (erro) {
                 bloco.classList.add('hidden');
-                mostrarMensagemErro(erro.message || 'Erro ao processar feriados.');
+                mostrarMensagemErro(erro.message || 'Erro ao consultar o CNPJ.');
             }
         }
+
