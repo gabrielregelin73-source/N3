@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-PT" class="scroll-smooth">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,24 +7,26 @@
     
     <!-- Tailwind CSS para Estilização Rápida e Responsiva -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css">
     
     <!-- FontAwesome para Ícones das Redes Sociais -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="index.css">
-    </head>
+</head>
 <body class="min-h-screen flex flex-col justify-between">
 
-    <!-- Cabeçalho de Navegação -->
+    <!-- ==========================================
+         CABEÇALHO DE NAVEGAÇÃO
+         ========================================== -->
     <header class="bg-[#1e293b] border-b border-[#334155] sticky top-0 z-50 py-4 px-6">
         <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             
             <a href="#home" class="text-lg font-bold tracking-wider text-indigo-400">
-                PORTFÓLIO ACADÉMICO
+                PORTFÓLIO ACADÊMICO
             </a>
             
             <nav class="flex space-x-6 text-sm font-medium text-slate-300">
                 <a href="#home" class="hover:text-indigo-400 transition-colors">Início</a>
-                <a href="#sobre" class="hover:text-indigo-400 transition-colors">Sobre Mim</a>
+                <a href="#sobre" class="hover:text-indigo-400 transition-colors">Meus Projetos</a>
                 <a href="#api-servicos" class="hover:text-indigo-400 transition-colors">Serviços API</a>
             </nav>
             
@@ -50,26 +52,27 @@
                     Gabriel Regelin Castro
                 </h1>
                 
-                <p class="text-slate-450 text-sm leading-relaxed max-w-lg text-justify text-slate-300">
-                    Olá sou aluno de analista de desenvolvimento de sistemas, tenho 19 anos, moro em Sinop-MT e estou a concluir o primeiro semestretécnico na UNIFASIPE. Sou apaixonado por tecnologia e desenvolvimento web, e estou entusiasmado para aplicar meus conhecimentos adquiridos no curso em projetos práticos e desafiadores.
+                <p class="text-slate-300 text-sm leading-relaxed max-w-lg text-justify">
+                    Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, tenho 19 anos, moro em Sinop - MT e estou concluindo o primeiro semestre técnico na UNIFASIPE. Sou apaixonado por tecnologia e desenvolvimento web, e estou entusiasmado para aplicar meus conhecimentos adquiridos no curso em projetos práticos e desafiadores.
                 </p>
 
                 <!-- Links de Redes Sociais Exigidos -->
                 <div class="flex flex-wrap gap-3 pt-2">
-                    <a href="https://github.com" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                    
+                    <a href="https://github.com" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-900 hover:border-indigo-500 transition-all">
                         <i class="fab fa-github text-indigo-400"></i> GitHub
                     </a>
                     
-                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-900 hover:border-indigo-500 transition-all">
                         <i class="fab fa-linkedin text-indigo-400"></i> LinkedIn
                     </a>
 
-                    <a href="https://www.instagram.com/gabriel_rcbr/" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
+                    <a href="https://www.instagram.com/gabriel_rcbr/" target="_blank" rel="noopener" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-900 hover:border-indigo-500 transition-all">
                         <i class="fab fa-instagram text-indigo-400"></i> Instagram
                     </a>
                     
-                    <a href="mailto:gabriel@unifasipe.edu.br" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-750 hover:border-indigo-500 transition-all">
-                        <i class="fas fa-envelope text-indigo-400"></i> Contacto
+                    <a href="mailto:gabriel@unifasipe.edu.br" class="flex items-center gap-2 px-4 py-2 rounded-lg bg-slate-800 border border-slate-700 text-xs hover:bg-slate-900 hover:border-indigo-500 transition-all">
+                        <i class="fas fa-envelope text-indigo-400"></i> Contato
                     </a>
                     
                 </div>
@@ -95,7 +98,7 @@
                         
                     </div>
                     
-                    <!-- Informações Académicas e de Localização -->
+                    <!-- Informações Acadêmicas e de Localização -->
                     <div class="border-t border-slate-700 pt-3 space-y-1.5 text-xs text-slate-400">
                         <p><strong>Instituição:</strong> UNIFASIPE</p>
                         <p><strong>Unidade:</strong> Sinop - MT</p>
@@ -109,30 +112,36 @@
         </section>
 
         <!-- ==========================================
-             SEÇÃO 2: DETALHES ACADÉMICOS / SOBRE MIM
+             SEÇÃO 2: HABILIDADES E COMPETÊNCIAS ("O Que Eu Posso Fazer")
              ========================================== -->
         <section id="sobre" class="space-y-6">
             
             <div class="border-b border-slate-800 pb-4">
-                <h2 class="text-2xl font-bold text-white">Sobre o Projeto</h2>
-                <p class="text-xs text-slate-400 mt-1">Metodologias e conceitos aplicados no desenvolvimento frontend.</p>
+                <h2 class="text-2xl font-bold text-white">Meus Projetos</h2>
+                <p class="text-xs text-slate-400 mt-1">Metodologias, conceitos e projetos práticos aplicados no desenvolvimento de software.</p>
             </div>
 
             <div class="grid sm:grid-cols-3 gap-4">
                 
+                <!-- Card 1: Layout Limpo (Agora é um bloco de informação estático) -->
                 <div class="p-5 rounded-lg bg-slate-800/50 border border-slate-800">
                     <h3 class="font-bold text-indigo-400 text-sm mb-1">Layout Limpo</h3>
-                    <p class="text-xs text-slate-400">Componentes estruturados de forma clara para facilitar a navegação em qualquer ecrã.</p>
+                    <p class="text-xs text-slate-400">Componentes estruturados de forma clara para facilitar a navegação em dispositivos de todas as dimensões.</p>
                 </div>
                 
-                <div class="p-5 rounded-lg bg-slate-800/50 border border-slate-800">
-                    <h3 class="font-bold text-indigo-400 text-sm mb-1">Tecnologias</h3>
-                    <p class="text-xs text-slate-400">Desenvolvimento com HTML5, Tailwind CSS e requisições dinâmicas nativas com JavaScript.</p>
-                </div>
+                <!-- Card 2: Tecnologias (Agora se tornou o link externo interativo e dinâmico) -->
+                <a href="https://aula-frontend-xoik.vercel.app/" target="_blank" rel="noopener" class="p-5 rounded-lg bg-slate-800/50 border border-slate-800 block hover:border-indigo-500 hover:bg-slate-800/80 transition-all cursor-pointer group">
+                    <div class="flex justify-between items-center mb-1">
+                        <h3 class="font-bold text-indigo-400 text-sm group-hover:text-indigo-300">Tecnologias</h3>
+                        <i class="fas fa-external-link-alt text-xs text-indigo-400 opacity-60 group-hover:opacity-100 transition-opacity"></i>
+                    </div>
+                    <p class="text-xs text-slate-400">Desenvolvimento com HTML5, Tailwind CSS e requisições nativas. Clique aqui para conferir!</p>
+                </a>
                 
+                <!-- Card 3: Versionamento -->
                 <div class="p-5 rounded-lg bg-slate-800/50 border border-slate-800">
                     <h3 class="font-bold text-indigo-400 text-sm mb-1">Versionamento</h3>
-                    <p class="text-xs text-slate-400">Código preparado para envio ao repositório GitHub e publicação automática na Vercel.</p>
+                    <p class="text-xs text-slate-400">Código preparado para envio ao repositório GitHub e publicação automática direta pela plataforma Vercel.</p>
                 </div>
                 
             </div>
@@ -167,7 +176,7 @@
                             <i class="fas fa-map-marker-alt text-indigo-400 text-base"></i>
                         </div>
                         
-                        <p class="text-xs text-slate-400">Obtenha dados de morada completos instantaneamente através do código postal.</p>
+                        <p class="text-xs text-slate-400">Obtenha dados de endereço completos instantaneamente através do código postal.</p>
                         
                         <input id="cep-campo" type="text" placeholder="Apenas números (Ex: 78550000)" maxlength="8" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-indigo-500">
                         
@@ -211,34 +220,30 @@
                     
                 </div>
 
-                <!-- SERVIÇO 3: FERIADOS NACIONAIS -->
+                <!-- SERVIÇO 3: CONSULTA DE CNPJ -->
                 <div class="card-basico p-5 flex flex-col justify-between">
                     
                     <div class="space-y-3">
                         
                         <div class="flex justify-between items-center">
-                            <h3 class="font-bold text-sm text-white">3. Calendário de Feriados</h3>
-                            <i class="fas fa-calendar-alt text-indigo-400 text-base"></i>
+                            <h3 class="font-bold text-sm text-white">3. Consulta de CNPJ</h3>
+                            <i class="fas fa-building text-indigo-400 text-base"></i>
                         </div>
                         
-                        <p class="text-xs text-slate-400">Verifique a listagem oficial de feriados nacionais indicando o ano desejado.</p>
+                        <p class="text-xs text-slate-400">Consulte os dados cadastrais básicos de uma empresa através do número de CNPJ.</p>
                         
-                        <select id="ano-campo" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-xs text-slate-300 focus:outline-none focus:border-indigo-500">
-                            <option value="2026">2026 (Ano Corrente)</option>
-                            <option value="2027">2027</option>
-                            <option value="2025">2025</option>
-                        </select>
+                        <input id="cnpj-campo" type="text" placeholder="Apenas números (Ex: 00000000000191)" maxlength="14" class="w-full bg-slate-900 border border-slate-700 rounded px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-indigo-500">
                         
                     </div>
                     
                     <div class="mt-4">
-                        <button onclick="obterFeriados()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-500 rounded text-xs font-semibold transition-colors">
-                            Listar Feriados
+                        <button onclick="obterCNPJ()" class="w-full py-2 bg-indigo-600 hover:bg-indigo-500 rounded text-xs font-semibold transition-colors">
+                            Pesquisar CNPJ
                         </button>
                     </div>
                     
-                    <!-- Área de Resposta Feriados -->
-                    <div id="bloco-resposta-feriados" class="hidden mt-3 pt-3 border-t border-slate-700 text-xs space-y-1 text-slate-300 max-h-40 overflow-y-auto"></div>
+                    <!-- Área de Resposta CNPJ -->
+                    <div id="bloco-resposta-cnpj" class="hidden mt-3 pt-3 border-t border-slate-700 text-xs space-y-1 text-slate-300 max-h-40 overflow-y-auto"></div>
                     
                 </div>
 
@@ -248,11 +253,11 @@
 
     </main>
 
-    <!-- Rodapé Académico -->
+    <!-- Rodapé Acadêmico -->
     <footer class="bg-[#1e293b] border-t border-[#334155] py-6 px-6 text-center text-xs text-slate-400">
         <p class="mb-1">© 2026 Gabriel Regelin Castro - Todos os direitos reservados.</p>
-        <p>Frontend Design Engineering - Trabalho Académico N3 - UNIFASIPE</p>
+        <p>Frontend Design Engineering - Trabalho Acadêmico N3 - UNIFASIPE</p>
     </footer>
-    <script src="index.script.js" defer></script>
+    <script src="index.script.js"></script>
 </body>
 </html>
